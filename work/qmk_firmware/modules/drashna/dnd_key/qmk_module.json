@@ -1,0 +1,10 @@
+{
+    "module_name": "Do Not Distrurb Key",
+    "maintainer": "drashna",
+    "keycodes": [
+        {
+            "key": "KC_DO_NOT_DISTURB",
+            "aliases": ["KC_DND"]
+        }
+    ]
+}
