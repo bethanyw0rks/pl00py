@@ -2,6 +2,16 @@
 
 **Edit → build → flash → test.** Docker builds the firmware file on your Mac. To apply a build, copy its `.uf2` file to the Ploopy’s **RPI-RP2** drive. You can compile as often as you like and flash only the builds you want to try.
 
+## What changed from Ploopy's stock firmware
+
+- **Right-handed base layer.** Swapped middle click and drag scroll. The inner top-right button is now middle click, and the bottom-right button is drag scroll.
+- **Drag-scroll button.** Hold it and roll the ball to scroll, then release to stop. Double-tap to latch scrolling on, then tap once to turn it off. The control layer still offers single-tap toggle mode.
+- **Ball drag-scroll sensitivity.** Set both drag-scroll divisors to `12.0`. Ploopy's stock settings were `1.0` horizontal and `0.3` vertical.
+- **Physical scroll knobs on macOS.** Lowered `TMAG5273_LOWRES_TICK_SIZE` from `480` to `320` so both knobs send more ticks per turn in the base layer.
+- **Build setup.** Added the missing `modules/drashna` submodule entry so the A+ acceleration and gesture modules can be checked out. The Docker command below builds Ploopy's `rev2_001` target.
+
+On my Mac, LinearMouse also controls how far each scroll tick moves the page. That's a macOS setting outside the firmware.
+
 ## 1. Edit the QMK source
 
 Your checkout is at `~/Documents/Junk Drawer/ploopy/work/qmk_firmware`. Open it in VS Code, then find these files inside the checkout:
@@ -10,6 +20,7 @@ Your checkout is at `~/Documents/Junk Drawer/ploopy/work/qmk_firmware`. Open it 
 | --- | --- |
 | Drag-scroll sensitivity and other device settings | `keyboards/ploopyco/aplus/config.h` |
 | Buttons and layers | `keyboards/ploopyco/aplus/keymaps/default/keymap.c` |
+| Physical scroll knob sensitivity | `keyboards/ploopyco/common/tmag5273wheel.h` |
 
 In `config.h`, `PLOOPY_DRAGSCROLL_DIVISOR_H` controls horizontal drag scroll and `PLOOPY_DRAGSCROLL_DIVISOR_V` controls vertical drag scroll. Larger values produce fewer scroll ticks for the same ball movement. Keep the `#define` at the start of each line when changing a value.
 
@@ -36,4 +47,4 @@ On success, QMK prints **Creating UF2 file for deployment** and Finder selects t
 3. When **RPI-RP2** appears in Finder, copy the freshly built `.uf2` onto it.
 4. The drive disappears as the A+ restarts. Test the change on the trackball.
 
-The bottom-left bootloader shortcut clears stored button mappings and onboard settings so the new QMK defaults load. VIA and QMK Toolbox are optional for this workflow. If drag scroll returns to hold mode, press the **right knob** to enter the control layer, press the **bottom-right button** once to switch to toggle mode, then press the right knob again to exit.
+The bottom-left bootloader shortcut clears stored button mappings and onboard settings so the new QMK defaults load. VIA and QMK Toolbox are optional for this workflow. Hold and double-tap are available by default after the reset. To switch to single-tap toggle mode, press the **right knob** to enter the control layer, press the **bottom-right button** once, then press the right knob again to exit.
