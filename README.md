@@ -10,7 +10,9 @@
 - **Physical scroll knobs on macOS.** Lowered `TMAG5273_LOWRES_TICK_SIZE` from `480` to `320` so both knobs send more ticks per turn in the base layer.
 - **Build setup.** Added the missing `modules/drashna` submodule entry so the A+ acceleration and gesture modules can be checked out. The Docker command below builds Ploopy's `rev2_001` target.
 
-On my Mac, LinearMouse also controls how far each scroll tick moves the page. That's a macOS setting outside the firmware.
+## Right-handed navigation layer
+
+![Top-down map of the Ploopy A+ showing the six button assignments and the turn and press actions for both knobs](docs/base-layer-navigation.svg)
 
 ## 1. Edit the QMK source
 

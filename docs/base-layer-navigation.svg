@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="470" viewBox="0 0 740 470" role="img" aria-labelledby="title description">
+  <title id="title">Ploopy A+ right-handed base layer</title>
+  <desc id="description">Top buttons, left to right: Back, Forward, Middle click, Right click. The lower left button is Left click. The lower right button is Drag scroll. Hold and roll to scroll momentarily, or double-tap to latch and tap again to stop. Turn the left knob for vertical scroll or hold it and flick the ball for gestures. Turn the right knob for horizontal scroll or press it to toggle the control layer.</desc>
+
+  <rect width="740" height="470" rx="28" fill="#eef2f6"/>
+  <rect x="40" y="26" width="660" height="418" rx="48" fill="#233149" stroke="#172236" stroke-width="2"/>
+
+  <g fill="#334662" stroke="#8091ab" stroke-width="1.5">
+    <rect x="65" y="51" width="136" height="121" rx="20"/>
+    <rect x="212" y="51" width="153" height="69" rx="18"/>
+    <rect x="539" y="51" width="136" height="121" rx="20"/>
+    <rect x="65" y="187" width="192" height="115" rx="22"/>
+  </g>
+  <g fill="#124c4e" stroke="#83e4d1" stroke-width="2">
+    <rect x="376" y="51" width="152" height="69" rx="18"/>
+    <rect x="483" y="187" width="192" height="115" rx="22"/>
+  </g>
+
+  <g aria-hidden="true">
+    <circle cx="370" cy="215" r="82" fill="#1a263b" stroke="#6f829f" stroke-width="2"/>
+    <circle cx="370" cy="215" r="70" fill="#dce7f4" stroke="#a1b4cc" stroke-width="2"/>
+    <ellipse cx="350" cy="191" rx="31" ry="17" transform="rotate(-29 350 191)" fill="#f7fafc" opacity=".72"/>
+  </g>
+
+  <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" text-anchor="middle" font-size="20" font-weight="650" fill="#f8fafc">
+    <text x="133" y="118">Back</text>
+    <text x="288.5" y="93">Forward</text>
+    <text x="452" y="93">Middle click</text>
+    <text x="607" y="118">Right click</text>
+    <text x="161" y="251">Left click</text>
+    <text x="579" y="222">Drag scroll</text>
+    <text x="370" y="222" fill="#233149">Trackball</text>
+  </g>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" text-anchor="middle" fill="#def7f1" font-size="15.5">
+    <text x="579" y="248">Hold + roll to scroll</text>
+    <text x="579" y="271">Double-tap to latch</text>
+    <text x="579" y="291">Tap again to stop</text>
+  </g>
+
+  <g fill="#334662" stroke="#8091ab" stroke-width="1.5">
+    <rect x="65" y="327" width="291" height="94" rx="21"/>
+    <rect x="384" y="327" width="291" height="94" rx="21"/>
+  </g>
+  <g fill="#233149" stroke="#9eacc0" stroke-width="1.5">
+    <circle cx="103" cy="374" r="24"/>
+    <circle cx="103" cy="374" r="18"/>
+    <circle cx="422" cy="374" r="24"/>
+    <circle cx="422" cy="374" r="18"/>
+  </g>
+  <path d="M103 359v5m319-5v5" stroke="#b8c5d6" stroke-width="2" stroke-linecap="round"/>
+
+  <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" fill="#f8fafc">
+    <g font-size="16" font-weight="650">
+      <text x="139" y="354">Left knob</text>
+      <text x="458" y="354">Right knob</text>
+    </g>
+    <g font-size="15.5" fill="#dce6f3">
+      <text x="139" y="378">Turn · Vertical scroll</text>
+      <text x="139" y="401">Hold + flick ball · Gesture</text>
+      <text x="458" y="378">Turn · Horizontal scroll</text>
+      <text x="458" y="401">Press · Toggle control layer</text>
+    </g>
+  </g>
+</svg>
