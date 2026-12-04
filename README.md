@@ -8,11 +8,24 @@
 - **Drag-scroll button.** Hold it and roll the ball to scroll, then release to stop. Double-tap to latch scrolling on, then tap once to turn it off. The control layer still offers single-tap toggle mode.
 - **Ball drag-scroll sensitivity.** Set both drag-scroll divisors to `12.0`. Ploopy's stock settings were `1.0` horizontal and `0.3` vertical.
 - **Physical scroll knobs on macOS.** Lowered `TMAG5273_LOWRES_TICK_SIZE` from `480` to `320` so both knobs send more ticks per turn in the base layer.
+- **Mission Control gesture on macOS.** The upward flick opens or closes Mission Control.
 - **Build setup.** Added the missing `modules/drashna` submodule entry so the A+ acceleration and gesture modules can be checked out. The Docker command below builds Ploopy's `rev2_001` target.
 
 ## Right-handed navigation layer
 
 ![Top-down map of the Ploopy A+ showing the six button assignments and the turn and press actions for both knobs](docs/base-layer-navigation.svg)
+
+### macOS window management
+
+In the right-handed base layer, hold the **left scroll knob**, flick the ball in the direction shown below, then release the knob to send the shortcut.
+
+| Flick | Action | macOS shortcut |
+| --- | --- | --- |
+| Left | Previous Space | Control + Left Arrow |
+| Right | Next Space | Control + Right Arrow |
+| Up | Open or close Mission Control | Control + Up Arrow |
+
+The firmware sends these shortcuts directly to macOS, so they work without LinearMouse.
 
 ## 1. Edit the QMK source
 
